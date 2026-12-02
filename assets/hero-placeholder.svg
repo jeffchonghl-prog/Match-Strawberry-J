@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="Iced matcha drink placeholder">
+  <rect width="480" height="480" rx="32" fill="#F3F8EF"/>
+  <circle cx="240" cy="240" r="190" fill="#E3EDDD"/>
+  <!-- straw -->
+  <rect x="262" y="52" width="14" height="150" rx="7" fill="#3F7D3A" transform="rotate(12 269 127)"/>
+  <!-- cup -->
+  <path d="M150 150 H330 L308 400 Q306 416 290 416 H190 Q174 416 172 400 Z" fill="#FFFFFF" stroke="#3F7D3A" stroke-width="6"/>
+  <!-- matcha -->
+  <path d="M158 200 H322 L306 392 Q305 404 292 404 H188 Q175 404 174 392 Z" fill="#A8D08D"/>
+  <path d="M158 200 H322 L318 245 H162 Z" fill="#CDE6B8"/>
+  <!-- ice -->
+  <rect x="195" y="215" width="44" height="44" rx="8" fill="#FFFFFF" opacity=".7" transform="rotate(-10 217 237)"/>
+  <rect x="250" y="250" width="40" height="40" rx="8" fill="#FFFFFF" opacity=".7" transform="rotate(12 270 270)"/>
+  <!-- lid -->
+  <rect x="140" y="136" width="200" height="22" rx="11" fill="#3F7D3A"/>
+  <text x="240" y="452" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A5A4A">Placeholder image: replace with your own photo</text>
+</svg>
